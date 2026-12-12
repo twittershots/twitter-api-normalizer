@@ -1,8 +1,8 @@
 # Twitter API Normalizer — Format Twitter/X API Responses
 
-Normalize Twitter/X API responses into a consistent TypeScript model. Currently supports twttr on RapidAPI.
+Normalize Twitter/X API responses into a consistent TypeScript model.
 
-The [TwitterShots screenshot API](https://twittershots.com/docs/api) uses this adapter to normalize Twitter/X API responses before rendering tweet screenshots.
+The [TwitterShots screenshot API](https://twittershots.com/docs/api) uses this RapidAPI adapter to normalize Twitter/X API responses before rendering tweet screenshots.
 
 ## Quick start
 
@@ -37,3 +37,7 @@ The same entry point exports `formatProfileImageUrl` for larger avatars and `for
 
 Run `npm publish --dry-run` to check the release locally. Both `npm pack` and
 `npm publish` compile TypeScript and run the tests before creating the package.
+
+## License
+
+[MIT](./LICENSE)
