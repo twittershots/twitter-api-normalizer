@@ -1,0 +1,138 @@
+{
+  "result": {
+    "tweet_result_by_rest_id": {
+      "result": {
+        "__typename": "Tweet",
+        "rest_id": "2131328065410404730",
+        "core": {
+          "user_results": {
+            "result": {
+              "core": {
+                "created_at_ms": 1765196775321,
+                "name": "Geek Lite",
+                "screen_name": "QingQ77"
+              },
+              "avatar": {
+                "image_url": "https://pbs.twimg.com/profile_images/2004028412730789892/4IFUGOl2_normal.jpg"
+              }
+            }
+          }
+        },
+        "legacy": {
+          "lang": "zh",
+          "possibly_sensitive": false
+        },
+        "details": {
+          "cashtag_entities": [],
+          "created_at_ms": 1796983183000,
+          "display_text_range": [0, 7],
+          "full_text": "很纯正的英语🤣 https://t.co/hPvNCWx0It",
+          "hashtag_entities": [],
+          "smarttags": [],
+          "timestamp_entities": []
+        },
+        "media_entities": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.x.com/hPvNCWx0It",
+            "expanded_url": "https://x.com/QingQ77/status/2131328065410404730/video/1",
+            "id_str": "2131327980387667968",
+            "indices": [8, 31],
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAAR2T/4GC25AAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABHZP/gYLbkAAAAA==",
+                "media_availability_v2": {
+                  "status": "Available"
+                },
+                "media_id": "2131327980387667968",
+                "media_info": {
+                  "__typename": "ApiVideo",
+                  "aspect_ratio": {
+                    "denominator": 3,
+                    "numerator": 4
+                  },
+                  "duration_millis": 6916,
+                  "preview_image": {
+                    "color_info": {
+                      "palette": [
+                        {
+                          "percentage": 63.13,
+                          "rgb": {
+                            "blue": 163,
+                            "green": 182,
+                            "red": 187
+                          }
+                        },
+                        {
+                          "percentage": 23.96,
+                          "rgb": {
+                            "blue": 25,
+                            "green": 24,
+                            "red": 24
+                          }
+                        },
+                        {
+                          "percentage": 5.78,
+                          "rgb": {
+                            "blue": 94,
+                            "green": 120,
+                            "red": 115
+                          }
+                        },
+                        {
+                          "percentage": 5.01,
+                          "rgb": {
+                            "blue": 69,
+                            "green": 108,
+                            "red": 156
+                          }
+                        },
+                        {
+                          "percentage": 0.5,
+                          "rgb": {
+                            "blue": 30,
+                            "green": 53,
+                            "red": 82
+                          }
+                        }
+                      ]
+                    },
+                    "original_img_height": 720,
+                    "original_img_url": "https://pbs.twimg.com/amplify_video_thumb/2131327980387667968/img/nYD8djQJqrMAtDoQ.jpg",
+                    "original_img_width": 960
+                  },
+                  "variants": [
+                    {
+                      "bit_rate": 256000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/2131327980387667968/vid/avc1/360x270/jfoso4amcrLVw6G1.mp4"
+                    },
+                    {
+                      "bit_rate": 832000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/2131327980387667968/vid/avc1/480x360/SzgA212_PLdwJZvd.mp4"
+                    },
+                    {
+                      "bit_rate": 2176000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/2131327980387667968/vid/avc1/960x720/A0HX5hxnutyJoOGN.mp4"
+                    },
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/2131327980387667968/pl/-gi12eaGn9ZTNJNa.m3u8"
+                    }
+                  ]
+                }
+              }
+            },
+            "url": "https://t.co/hPvNCWx0It"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "twitter-api-normalizer",
+  "version": "0.1.2",
+  "description": "Normalize Twitter/X API responses into a consistent TypeScript model. Currently supports twttr on RapidAPI.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/twittershots/twitter-api-normalizer.git"
+  },
+  "sideEffects": false,
+  "files": ["dist", "README.md", "LICENSE"],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./twttr": { "types": "./dist/adapters/twttr.d.ts", "import": "./dist/adapters/twttr.js" },
+    "./format": { "types": "./dist/format.d.ts", "import": "./dist/format.js" }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepack": "npm test"
+  },
+  "devDependencies": { "typescript": "^5.6.3" },
+  "engines": { "node": ">=18" },
+  "keywords": ["twitter", "x", "twttr", "rapidapi", "normalize", "typescript"]
+}
