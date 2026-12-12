@@ -1,4 +1,4 @@
-# Twitter API Normalizer — twttr / RapidAPI Adapter
+# Twitter API Normalizer — Format Twitter/X API Responses
 
 Normalize Twitter/X API responses into a consistent TypeScript model. Currently supports twttr on RapidAPI.
 
